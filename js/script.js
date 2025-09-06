@@ -41,7 +41,6 @@ function displayGames(games) {
       </div>
     `;
 
-    // Click event for details
     col.querySelector(".game-card").addEventListener("click", () => {
       window.location.href = `details.html?id=${game.id}`;
     });
@@ -50,7 +49,6 @@ function displayGames(games) {
   });
 }
 
-// Filter by genre
 document.querySelectorAll(".genre-btn").forEach(btn => {
   btn.addEventListener("click", () => {
     const genre = btn.getAttribute("data-genre").toLowerCase();
@@ -61,7 +59,6 @@ document.querySelectorAll(".genre-btn").forEach(btn => {
   });
 });
 
-// Search functionality
 searchBox.addEventListener("input", () => {
   const searchTerm = searchBox.value.toLowerCase();
   const filtered = allGames.filter(game =>
@@ -70,5 +67,4 @@ searchBox.addEventListener("input", () => {
   displayGames(filtered);
 });
 
-// Init
 fetchGames();
