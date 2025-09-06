@@ -1,0 +1,65 @@
+body {
+  font-family: "Nerko One", cursive;
+  font-weight: 500;
+  font-style: normal ;
+  font-size: 14px;
+  line-height: 17px;
+  background-color: #1a1a1a;
+  
+}
+
+.navbar{
+  width: 80%;
+  margin: auto;
+  border-radius: 50px;
+
+}
+
+.custom-navbar {
+  background-color: #130894;
+  padding: 0.8rem 1rem;
+}
+
+.search-box {
+  background-color: #ffefef;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+.search-box::placeholder {
+  color: #aaa;
+}
+
+.card {
+  border: none;
+  background-color: rgb(39, 43, 48);
+  transition: 0.4s ease-in-out;
+  color: #fff;
+  filter: grayscale(80%);
+
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  filter: grayscale(0%);
+}
+
+.badge {
+  font-size: 0.8rem;
+}
+
+/* details page */
+.details-card {
+  background-color: rgb(61, 61, 61);
+  border: none;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+.card-text{
+  color: rgb(201, 205, 212)!important;
+  font-family: "Nerko One", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 17px;
+}
